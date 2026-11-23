@@ -196,8 +196,8 @@ You can read releases logs https://github.com/epezent/implot/releases for more d
 #include "implot.h"
 #ifndef IMGUI_DISABLE
 #include "implot_internal.h"
-#ifdef IMGUI_BUNDLE_WITH_IMGUI_KIT
-#include "imgui_kit/imgui_kit.h"  // ImGuiTouch::SetRectPinchAsWheel
+#ifdef IMGUI_BUNDLE_WITH_IMGUI_TOUCH
+#include "imgui_touch/imgui_touch.h"  // ImGuiTouch::SetRectPinchAsWheel
 #endif
 
 #include <stdlib.h>
@@ -1968,7 +1968,7 @@ bool UpdateInput(ImPlotPlot& plot) {
     ImPlotContext& gp = *GImPlot;
     ImGuiIO& IO = ImGui::GetIO();
 
-#ifdef IMGUI_BUNDLE_WITH_IMGUI_KIT
+#ifdef IMGUI_BUNDLE_WITH_IMGUI_TOUCH
     // On a touch screen, a pinch on the plot zooms it, as the wheel does (each notch scales its range by 1 + ZoomRate;
     // ImPlot reads only the wheel's sign), and two fingers moved together box-select (a finger already pans)
     ImGuiTouch::SetRectPinchAsWheel(plot.PlotRect.Min, plot.PlotRect.Max, 1.0f + ImAbs(gp.InputMap.ZoomRate),
