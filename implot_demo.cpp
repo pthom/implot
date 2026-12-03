@@ -1257,6 +1257,7 @@ IMPLOT_DEMO_TYPE_GATED(Demo_PerIndexColors_ColorfulBars_) {
 }
 
 void Demo_PerIndexColors() {
+    IMGUI_DEMO_MARKER("Plots/Per-Index Colors");
     // Colorful Lines
     IMGUI_DEMO_MARKER("Colorful Lines");
     static float xs1[1001], ys1[1001];
@@ -2511,6 +2512,7 @@ void Demo_Tables() {
 //-----------------------------------------------------------------------------
 
 void Demo_ItemStylingAndSpec() {
+    IMGUI_DEMO_MARKER("Tools/Item Styling and Spec");
     static ImVec2 data1[20];
     for (int i = 0; i < 20; ++i) {
         data1[i].x = i * 1/19.0f;
